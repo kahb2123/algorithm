@@ -5,6 +5,21 @@
   overflow: hidden;
   border-top: 1px solid rgba(255, 255, 255, 0.2);
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+/* Content container - keeps content centered */
+.clients-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
 }
 
 /* Enhanced decorative elements with gradient overlay */
@@ -19,6 +34,7 @@
   border-radius: 50%;
   pointer-events: none;
   animation: floatGlow 15s ease-in-out infinite;
+  z-index: 1;
 }
 
 .clients-section::after {
@@ -32,6 +48,7 @@
   border-radius: 50%;
   pointer-events: none;
   animation: floatGlow 18s ease-in-out infinite reverse;
+  z-index: 1;
 }
 
 /* Additional gradient overlay for depth */
@@ -280,6 +297,11 @@
 @media (max-width: 768px) {
   .clients-section {
     padding: var(--spacing-xl) 0;
+    width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
   }
   
   .clients-subtitle {

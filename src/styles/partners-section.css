@@ -1,10 +1,16 @@
 .partners-section {
   padding: var(--spacing-xxl) 0;
-  background: #8686C0; /* New background color */
+  background: #8686C0;
   position: relative;
   overflow: hidden;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
   border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
 }
 
 /* Decorative elements - adjusted for new background */
@@ -15,10 +21,11 @@
   right: -10%;
   width: 500px;
   height: 500px;
-  background: rgba(255, 255, 255, 0.08); /* Lightened for contrast */
+  background: rgba(255, 255, 255, 0.08);
   opacity: 0.5;
   border-radius: 50%;
   pointer-events: none;
+  z-index: 1;
 }
 
 .partners-section::after {
@@ -32,15 +39,25 @@
   opacity: 0.5;
   border-radius: 50%;
   pointer-events: none;
+  z-index: 1;
+}
+
+/* Content container - keeps content centered */
+.partners-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
 }
 
 .partners-subtitle {
   text-align: center;
-  color: #ffffff; /* White text for contrast on #8686C0 */
+  color: #ffffff;
   margin-bottom: var(--spacing-xl);
   font-size: var(--font-size-lg);
   position: relative;
-  z-index: 1;
+  z-index: 2;
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
@@ -54,7 +71,7 @@
   overflow-x: auto;
   overflow-y: hidden;
   position: relative;
-  z-index: 1;
+  z-index: 2;
   padding: 20px 0 30px;
   scroll-behavior: smooth;
   -webkit-overflow-scrolling: touch;
@@ -167,13 +184,13 @@
 }
 
 .partner-item:hover .partner-name {
-  color: #8686C0; /* Match section background color */
+  color: #8686C0;
 }
 
 .partner-country {
   font-size: var(--font-size-xs);
   color: #5e6f88;
-  background: rgba(134, 134, 192, 0.08); /* Using the new color with opacity */
+  background: rgba(134, 134, 192, 0.08);
   padding: 5px 12px;
   border-radius: 30px;
   display: inline-block;
@@ -184,19 +201,21 @@
 }
 
 .partner-item:hover .partner-country {
-  background: #8686C0; /* Solid new color */
+  background: #8686C0;
   color: #ffffff;
   border-color: #8686C0;
 }
 
 /* Section title override for this specific section */
 .partners-section .section-title {
-  color: #ffffff; /* White text for contrast */
+  color: #ffffff;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 2;
 }
 
 .partners-section .section-title::after {
-  background: #ffffff; /* White underline */
+  background: #ffffff;
 }
 
 /* Responsive */
@@ -224,6 +243,11 @@
 @media (max-width: 768px) {
   .partners-section {
     padding: var(--spacing-xl) 0;
+    width: 100vw;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
   }
   
   .partners-subtitle {
