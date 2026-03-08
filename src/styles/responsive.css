@@ -1,0 +1,93 @@
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+/* Large devices (laptops/desktops, 992px to 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .container {
+    max-width: 960px;
+  }
+  
+  h1 { font-size: calc(var(--font-size-5xl) * 0.9); }
+  h2 { font-size: calc(var(--font-size-4xl) * 0.9); }
+}
+
+/* Medium devices (landscape tablets, 768px to 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .container {
+    max-width: 720px;
+  }
+  
+  h1 { font-size: calc(var(--font-size-5xl) * 0.8); }
+  h2 { font-size: calc(var(--font-size-4xl) * 0.8); }
+  h3 { font-size: calc(var(--font-size-3xl) * 0.8); }
+  
+  .section {
+    padding: var(--spacing-xl) 0;
+  }
+}
+
+/* Small devices (portrait tablets and large phones, 576px to 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  .container {
+    max-width: 540px;
+  }
+  
+  h1 { font-size: calc(var(--font-size-5xl) * 0.7); }
+  h2 { font-size: calc(var(--font-size-4xl) * 0.7); }
+  h3 { font-size: calc(var(--font-size-3xl) * 0.7); }
+  
+  .section {
+    padding: var(--spacing-lg) 0;
+  }
+}
+
+/* Extra small devices (phones, 575px and down) */
+@media (max-width: 575px) {
+  .container {
+    padding: 0 15px;
+  }
+  
+  h1 { font-size: calc(var(--font-size-5xl) * 0.6); }
+  h2 { font-size: calc(var(--font-size-4xl) * 0.6); }
+  h3 { font-size: calc(var(--font-size-3xl) * 0.6); }
+  
+  .section {
+    padding: var(--spacing-lg) 0;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    font-size: var(--font-size-sm);
+  }
+}
+
+/* Print styles */
+@media print {
+  .header,
+  .footer,
+  .whatsapp-button,
+  .contact-buttons,
+  .hero-buttons,
+  .btn {
+    display: none !important;
+  }
+  
+  body {
+    background: white;
+    color: black;
+  }
+  
+  a {
+    text-decoration: none;
+    color: black;
+  }
+  
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+}

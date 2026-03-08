@@ -1,0 +1,21 @@
+.products-page {
+  min-height: 100vh;
+}
+
+.products-grid-section {
+  padding: var(--spacing-xxl) 0;
+  background: var(--light-color);
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-xl);
+}
+
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+}
